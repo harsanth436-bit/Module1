@@ -25,6 +25,7 @@ else:
 ## Output
 
 Enter a number: 8
+
 The number is Even.
 ## Result
 The program was executed successfully and the given number was checked using if...else statements.
