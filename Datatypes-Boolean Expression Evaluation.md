@@ -35,15 +35,23 @@ print("True * True =", True * True)
 ## Output
 
 Boolean Expressions:
+
 True and False = False
+
 True or False = True
+
 not True = False
 
 Arithmetic Expressions:
+
 True + True = 2
+
 True + False = 1
+
 False + False = 0
+
 True * False = 0
+
 True * True = 1
 
 ## Result
